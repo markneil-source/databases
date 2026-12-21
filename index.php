@@ -4,7 +4,7 @@ $username = 'root';
 $password = 'gfZTZkGMdfnIrVmLFaOIADfwJzaxamAy';
 
 $problem = filter_input(INPUT_GET, 'problem', FILTER_VALIDATE_INT, [
-    'options' => ['min_range' => 1, 'max_range' => 105]
+    'options' => ['min_range' => 31, 'max_range' => 60]
 ]);
 
 $columns = [];
@@ -61,7 +61,7 @@ function escapeHtml($value) {
             <option value="" disabled <?= !is_int($problem) ? 'selected' : '' ?>>
                 Select a problem
             </option>
-            <?php for ($number = 1; $number <= 105; $number++): ?>
+            <?php for ($number = 31; $number <= 60; $number++): ?>
                 <option value="<?= $number ?>" <?= $problem === $number ? 'selected' : '' ?>>
                     Problem <?= $number ?>
                 </option>
