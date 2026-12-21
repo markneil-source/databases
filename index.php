@@ -1,7 +1,7 @@
 <?php
-$database = 'pos_Database';
+$database = 'railway';
 $username = 'root';
-$password = 'MarkNeil#4545';
+$password = 'gfZTZkGMdfnIrVmLFaOIADfwJzaxamAy';
 
 $problem = filter_input(INPUT_GET, 'problem', FILTER_VALIDATE_INT, [
     'options' => ['min_range' => 1, 'max_range' => 105]
@@ -13,7 +13,7 @@ $message = '';
 
 try {
     $connection = new PDO(
-        "mysql:host=127.0.0.1;port=3306;dbname=$database;charset=utf8mb4",
+        "mysql:host=switchyard.proxy.rlwy.net;port=35674;dbname=$database;charset=utf8mb4",
         $username,
         $password,
         [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
