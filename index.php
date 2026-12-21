@@ -39,7 +39,7 @@ try {
     }
 } catch (PDOException $error) {
     error_log($error->getMessage());
-    $message = 'there is an error loading the report. look for PHP error log.';
+    $message = 'Error: '. $error->getMessage();
 }
 
 function escapeHtml($value) {
